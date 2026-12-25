@@ -1,0 +1,11 @@
+{
+  "name": "bulker-sucker",
+  "private": true,
+  "scripts": {
+    "test": "node --test tests/*.test.cjs",
+    "start": "node BULKER_SUCKER/server.js"
+  },
+  "dependencies": {
+    "@vercel/functions": "4.0.6"
+  }
+}

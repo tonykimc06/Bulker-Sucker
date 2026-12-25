@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 108" preserveAspectRatio="none">
+ <defs>
+  <linearGradient id="red" x1=".2" y1="0" x2=".65" y2="1">
+   <stop stop-color="#f12a21"/><stop offset=".48" stop-color="#e51c19"/><stop offset="1" stop-color="#b10a0c"/>
+  </linearGradient>
+  <filter id="bristle" x="-5%" y="-10%" width="110%" height="120%">
+   <feTurbulence type="fractalNoise" baseFrequency=".18 .84" numOctaves="3" seed="18" result="grain"/>
+   <feDisplacementMap in="SourceGraphic" in2="grain" scale="6" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+ </defs>
+ <g filter="url(#bristle)" fill="url(#red)">
+  <path d="M19 21L35 16 20 14Q171-2 361 7L337 10 420 16 386 17 405 23 379 28 435 34 418 37 454 41 404 41 429 48 420 53 436 54 387 60 395 66 367 67 418 73 368 74 388 81 339 84 366 88Q213 84 52 101L29 99 41 94 12 93 21 85 9 84 16 78 3 75 2 64 13 57 10 51 17 48 7 40 19 32 9 29Z"/>
+  <path d="M54 12Q199-6 385 7Q213-4 54 15M30 105L72 99 289 89 346 91 295 93 162 96ZM294 80L409 76 335 82M390 29L451 35 386 31M410 58L457 57 398 61M287 94L373 94 323 92Z"/>
+ </g>
+</svg>

@@ -14,6 +14,12 @@
 
 [게임 실행](https://bulkersucker.vercel.app/) · [Campus War](https://luma.com/bwj3nat2?locale=ko) · [쇼케이스](https://luma.com/q18pd2k1)
 
+## 프로젝트 파일
+
+- [활동 자료](materials/)　[Downloads](materials/Downloads) · [bulker sucker](materials/bulker%20sucker) · [모기vs헬창](materials/%EB%AA%A8%EA%B8%B0vs%ED%97%AC%EC%B0%BD)
+- [소스 코드](source/)　[B02-gati](source/B02-gati) · [bulker_sucker](source/bulker_sucker)
+- [대용량 발표 자료와 게임 영상](https://github.com/tonykimc06/Bulker-Sucker/releases/tag/archive-01)
+
 ---
 
 [김지후 · 전체 프로젝트](https://github.com/tonykimc06)

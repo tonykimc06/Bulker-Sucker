@@ -1,0 +1,16 @@
+{
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/BULKER_SUCKER/BULKER_SUCKER.html"
+    }
+  ],
+  "regions": [
+    "icn1"
+  ],
+  "functions": {
+    "api/rooms.js": {
+      "maxDuration": 300
+    }
+  }
+}
